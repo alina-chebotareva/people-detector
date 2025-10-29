@@ -1,0 +1,39 @@
+# --- Python ---
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# --- IDE / OS ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# --- Notebooks / experiments ---
+.ipynb_checkpoints/
+
+# --- Logs & env ---
+*.log
+.env
+.env.*
+
+# --- Models / artifacts ---
+*.pt
+*.onnx
+checkpoints/
+runs/
+models/
+
+# --- Video & media (inputs/outputs) ---
+*.mp4
+*.avi
+*.mkv
+*.mov
+out*.*
